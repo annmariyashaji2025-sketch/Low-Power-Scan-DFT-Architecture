@@ -42,3 +42,41 @@ This repository implements a synchronized, dual-tier low-power scan architecture
 | Simulation | QuestaSim |
 
 ## Repository structure
+.
+├── RTL Codes/
+│   ├── s1423/
+│   │   ├── 2seg/s1423_dual_2crt.v
+│   │   ├── 3seg/s1423_dual_3seg.v
+│   │   └── 4seg/s1423_dual_4seg.v
+│   └── s368/s386_dual_corr.v
+├── Scripts/
+│   ├── dual_corr.tcl
+│   ├── dual_saif.tcl
+│   └── s1423/
+│       ├── 2seg/ (dual_2seg.tcl, exact_saif.tcl)
+│       ├── 3seg/ (dual_3seg.tcl, exact_saif3seg.tcl)
+│       └── 4seg/ (dual_4seg.tcl, exact_saif_4.tcl)
+├── Testbenches/
+│   ├── s1423/
+│   │   ├── 2seg/tb_s1423_dual2seg.v
+│   │   ├── 3seg/tb_s1423_dual3seg.v
+│   │   └── 4seg/tb_s1423_dual4seg.v
+│   └── s368/tb_s386_dual.v
+└── Outputs/
+    ├── Netlist/
+    │   ├── s1423/
+    │   │   ├── 2seg/s1423_dualcrt2_netlist.v
+    │   │   ├── 3seg/s1423_dualcrt3_netlist.v
+    │   │   └── 4seg/s1423_dualcrt4_netlist.v
+    │   └── s368/s386_dualcrt_netlist.v
+    └── Screenshot/
+        ├── Area/
+        │   ├── s1423/ (2seg/, 3seg/, 4seg/)
+        │   └── s368/area.png
+        └── Power/
+            ├── s1423/ (2seg/, 3seg/, 4seg/)
+            └── s368/pow.png
+- **RTL Codes/** contains the Verilog designs, organized by benchmark and scan segmentation.
+- **Scripts/** contains Tcl scripts for synthesis and SAIF-based power analysis.
+- **Testbenches/** contains the Verilog simulation testbenches.
+- **Outputs/** contains generated netlists and area/power screenshots.
