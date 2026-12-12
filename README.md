@@ -53,10 +53,10 @@ Low-Power-Scan-DFT-Architecture/
 │   │   │   └── s1423_dual_3seg.v
 │   │   └── 4seg/
 │   │       └── s1423_dual_4seg.v
-│   └── s368/
+│   └── s386/
 │       └── s386_dual_corr.v
 ├── Scripts/
-|   ├── s368/
+|   ├── s386/
 │   |   ├── dual_corr.tcl
 │   |   └── dual_saif.tcl
 │   └── s1423/
@@ -77,7 +77,7 @@ Low-Power-Scan-DFT-Architecture/
 │   │   │   └── tb_s1423_dual3seg.v
 │   │   └── 4seg/
 │   │       └── tb_s1423_dual4seg.v
-│   └── s368/
+│   └── s386/
 │       └── tb_s386_dual.v
 └── Outputs/
     ├── Netlist/
@@ -88,7 +88,7 @@ Low-Power-Scan-DFT-Architecture/
     │   │   │   └── s1423_dualcrt3_netlist.v
     │   │   └── 4seg/
     │   │       └── s1423_dualcrt4_netlist.v
-    │   └── s368/
+    │   └── s386/
     │       └── s386_dualcrt_netlist.v
     └── Screenshot/
         ├── Area/
@@ -99,7 +99,7 @@ Low-Power-Scan-DFT-Architecture/
         |   |   |    └──area.png      
         │   │   └── 4seg/
         |   |       └──area.png      
-        │   └── s368/
+        │   └── s386/
         │       └── area.png
         └── Power/
             ├── s1423/
@@ -109,7 +109,7 @@ Low-Power-Scan-DFT-Architecture/
             |   |     └── pow.png  
             │   └── 4seg/
             |       └── pow.png  
-            └── s368/
+            └── s386/
                 └── pow.png
 ```
 
