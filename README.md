@@ -18,7 +18,7 @@ This repository implements a synchronized, dual-tier low-power scan architecture
 ### ISCAS'89 `s386` (Pilot Benchmark)
 | Architecture | Dynamic Power (uW) | Net Switching Power (uW) | Total Area (um^2) | Dynamic Power Reduction |
 | :--- | :---: | :---: | :---: | :---: |
-| Automated Tool Baseline (`insert_dft`)| 12.11 | 2.49 | — | Baseline |
+| Automated Tool Baseline (`insert_dft`)| 12.11 | 2.49 | 244.8 | Baseline |
 | Early Dual-Tier (Shadow Latches) | 13.67 | 1.89 | 357.60 | -12.88% *(Cell inflation)* |
 | **Proposed Dual-Tier (Zero-Clamping)** | **7.31** | **1.57** | **290.00** | **39.64% Reduction** |
 
